@@ -1,155 +1,119 @@
 <a href="https://guilhem0908.github.io"><img src="assets/banner.svg" width="100%" alt="Guilhem Carmouze, robotics engineering student: 3D Gaussian Splatting, 360° vision, robot navigation"></a>
 
-Final-year robotics engineering student at **UPSSITECH** (University of Toulouse), in the *Systèmes Robotiques et Interactifs* programme: five years of automatic control, real-time software and AI applied to robots that perceive, decide and act. I work on **3D Gaussian Splatting, 360° vision and robot navigation**, and was a research intern at **AIST** in Tsukuba, Japan, in 2026.
+Final-year robotics engineering student at **UPSSITECH** (University of Toulouse — *Systèmes Robotiques et Interactifs*, Master's level, graduating June 2027), trained with researchers from **LAAS-CNRS** and **IRIT**. Formerly a computer vision research intern at **AIST** in Tsukuba, Japan (2026).
 
-**Looking for a 6-month end-of-studies internship from March 2027** in robotics, 3D vision or autonomous navigation.
+**Seeking a 20–24 week end-of-studies internship starting March 2027 in Toulouse** — Robotics, 3D Vision, AI, and Autonomous Systems.
 
-[Portfolio](https://guilhem0908.github.io) · [CV](https://guilhem0908.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/guilhem-carmouze/) · [Email](mailto:l7guilhem@gmail.com)
+Toulouse, France · [Portfolio](https://guilhem0908.github.io) · [CV](https://guilhem0908.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/guilhem-carmouze/) · [Email](mailto:l7guilhem@gmail.com)
 
 ## Skills
 
 <table>
 <tr>
-<td width="170" valign="middle"><b>3D vision</b></td>
-<td width="620">
-<img src="https://img.shields.io/badge/Gaussian_Splatting-1632D4?style=flat-square" alt="Gaussian Splatting">
+<td width="185" valign="middle"><b>Robotics &amp; Simulation</b></td>
+<td width="605">
+<img src="https://img.shields.io/badge/ROS_2_Jazzy_%2F_Humble-1632D4?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Jazzy / Humble">
+<img src="https://img.shields.io/badge/Gazebo_Harmonic-1632D4?style=flat-square" alt="Gazebo Harmonic">
+<img src="https://img.shields.io/badge/MuJoCo-1632D4?style=flat-square" alt="MuJoCo">
+<img src="https://img.shields.io/badge/DISCOVERSE-1632D4?style=flat-square" alt="DISCOVERSE">
+<img src="https://img.shields.io/badge/PlanSys2_%2F_PDDL-1632D4?style=flat-square" alt="PlanSys2 / PDDL">
+<img src="https://img.shields.io/badge/ros2__control-1632D4?style=flat-square" alt="ros2_control">
+<img src="https://img.shields.io/badge/ISO%2FTS_15066-1632D4?style=flat-square" alt="ISO/TS 15066">
+<img src="https://img.shields.io/badge/A%2A_%2F_RRT_%2F_QP-1632D4?style=flat-square" alt="A* / RRT / QP">
+</td>
+</tr>
+<tr>
+<td width="185" valign="middle"><b>3D Vision &amp; AI</b></td>
+<td width="605">
+<img src="https://img.shields.io/badge/3D_Gaussian_Splatting-1632D4?style=flat-square" alt="3D Gaussian Splatting">
 <img src="https://img.shields.io/badge/3DGRUT-1632D4?style=flat-square" alt="3DGRUT">
 <img src="https://img.shields.io/badge/Splatfacto-1632D4?style=flat-square" alt="Splatfacto">
 <img src="https://img.shields.io/badge/COLMAP-1632D4?style=flat-square" alt="COLMAP">
-<img src="https://img.shields.io/badge/OpenCV-1632D4?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/Equirectangular_geometry-1632D4?style=flat-square" alt="Equirectangular geometry">
-</td>
-</tr>
-<tr>
-<td width="170" valign="middle"><b>Robotics &amp; navigation</b></td>
-<td width="620">
-<img src="https://img.shields.io/badge/ROS_2_Humble-1632D4?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble">
-<img src="https://img.shields.io/badge/MuJoCo-1632D4?style=flat-square" alt="MuJoCo">
-<img src="https://img.shields.io/badge/DISCOVERSE-1632D4?style=flat-square" alt="DISCOVERSE">
-<img src="https://img.shields.io/badge/A%2A_path_planning-1632D4?style=flat-square" alt="A* path planning">
-<img src="https://img.shields.io/badge/Kachaka_API-1632D4?style=flat-square" alt="Kachaka API">
-<img src="https://img.shields.io/badge/Robot_kinematics-1632D4?style=flat-square" alt="Robot kinematics">
-</td>
-</tr>
-<tr>
-<td width="170" valign="middle"><b>Machine learning</b></td>
-<td width="620">
+<img src="https://img.shields.io/badge/Video_Diffusion-1632D4?style=flat-square" alt="Video Diffusion">
 <img src="https://img.shields.io/badge/PyTorch-1632D4?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/NumPy-1632D4?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/SciPy-1632D4?style=flat-square&logo=scipy&logoColor=white" alt="SciPy">
-<img src="https://img.shields.io/badge/Video_diffusion-1632D4?style=flat-square" alt="Video diffusion">
+<img src="https://img.shields.io/badge/OpenCV-1632D4?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/ZED_2_RGB--D-1632D4?style=flat-square" alt="ZED 2 RGB-D">
 </td>
 </tr>
 <tr>
-<td width="170" valign="middle"><b>Software &amp; tooling</b></td>
-<td width="620">
+<td width="185" valign="middle"><b>Software &amp; Web</b></td>
+<td width="605">
 <img src="https://img.shields.io/badge/Python-1632D4?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/C-1632D4?style=flat-square&logo=c&logoColor=white" alt="C">
 <img src="https://img.shields.io/badge/C%2B%2B-1632D4?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/TypeScript-1632D4?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/JavaScript-1632D4?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<br>
-<img src="https://img.shields.io/badge/Git-1632D4?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Linux-1632D4?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/React-1632D4?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Three.js-1632D4?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/WebSocket_%2F_Web_Bluetooth-1632D4?style=flat-square" alt="WebSocket / Web Bluetooth">
+</td>
+</tr>
+<tr>
+<td width="185" valign="middle"><b>Tooling &amp; HPC</b></td>
+<td width="605">
 <img src="https://img.shields.io/badge/Docker-1632D4?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Singularity-1632D4?style=flat-square" alt="Singularity">
-<img src="https://img.shields.io/badge/HPC_%28PBS%29-1632D4?style=flat-square" alt="HPC (PBS)">
+<img src="https://img.shields.io/badge/HPC_%28PBS_%2F_ABCI%29-1632D4?style=flat-square" alt="HPC (PBS / ABCI)">
+<img src="https://img.shields.io/badge/Linux-1632D4?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Git-1632D4?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/pytest-1632D4?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
+<img src="https://img.shields.io/badge/Google_Cloud_Run-1632D4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Run">
 </td>
 </tr>
 <tr>
-<td width="170" valign="middle"><b>Spoken languages</b></td>
-<td width="620">French (native) · English (professional) · Spanish (basic)</td>
+<td width="185" valign="middle"><b>Languages</b></td>
+<td width="605">French (native) · English (professional — 4-month internship in Japan) · Spanish (basic)</td>
 </tr>
 </table>
 
-## How I work
+## Education
 
-- **Written communication.** Twelve dated [weekly notes](https://github.com/guilhem0908/artifixer-360-pipeline/tree/main/docs/weekly_progress) and a [handover guide](https://github.com/guilhem0908/artifixer-360-pipeline/blob/main/docs/HANDOVER.md), public in `artifixer-360-pipeline`.
-- **Working in English.** Four months in a Japanese research lab, and a 29-page [internship report](https://github.com/guilhem0908/artifixer-360-pipeline/blob/main/docs/assets/readme/Rapport_de_stage_2026_CARMOUZE_Guilhem.pdf), all in English.
-- **Rigour and honesty.** I wrote my own acceptance gates, then published [the run that failed them](https://github.com/guilhem0908/artifixer-360-pipeline/blob/main/docs/weekly_progress/2026-08-09.md) with its diagnosis.
-- **Teamwork.** A team of six on the Fil Rouge robot, and the Formula Student driverless team. My repositories state my part and credit teammates by name.
-- **Transparency about AI.** The report's appendix and my side-project READMEs both state where AI tools were used.
+- **UPSSITECH, University of Toulouse** (2024 – June 2027) — *Diplôme d'ingénieur* in Robotic and Interactive Systems (SRI), Master's level (CTI / EUR-ACE), taught with researchers from **LAAS-CNRS** and **IRIT**.
+- **UPSSITECH Preparatory Cycle (CUPGE)** (2022 – 2024) — Mathematics, Physics, Computer Science.
 
-## Engineering school: UPSSITECH, Robotic and Interactive Systems (SRI)
+## Research Internship — AIST, Tsukuba, Japan (April – August 2026)
 
-A five-year engineering programme of the University of Toulouse (*Diplôme d'ingénieur*, Master's level, CTI-accredited, EUR-ACE label), taught by researchers from **LAAS-CNRS** and **IRIT**. It trains engineers to develop and deploy complete robotic systems, with all the software their autonomy needs.
+**360° Navigation Observations from 3D Gaussian Splatting** — Computer Vision Research Team, Artificial Intelligence Research Center (AIRC). [Case study](https://guilhem0908.github.io/work/aist-360-navigation/) · [Report (PDF)](https://github.com/guilhem0908/artifixer-360-pipeline/blob/main/docs/assets/readme/Rapport_de_stage_2026_CARMOUZE_Guilhem.pdf)
 
-| What the programme builds | In practice |
+<a href="https://github.com/guilhem0908/artifixer-360-pipeline"><img src="assets/aist-artifixer-360.jpg" width="100%" alt="Comparison between raw 3DGRUT equirectangular panorama and repaired ArtiFixer-360 output"></a>
+
+| Repository | Scope &amp; Technical Details |
 | :-- | :-- |
-| **A three-part core** | Automatic control, real-time computing and artificial intelligence. |
-| **The perception, decision, action loop** | Multi-sensor perception, decision-making and learning, motion planning and sensorimotor control. |
-| **Interaction** | Multimodal human-robot interaction: image, sound, text, dialogue. |
-| **Every kind of robot** | Industrial arms, mobile robots, humanoids; service, exploration and agricultural robotics. |
-| **A team project every year** | Projet Fil Rouge in the first year of the cycle, a study and research project in the second, and a final-year large-scale project in which the class works as a contractor answering an industrial client's specification. |
-| **Industry 4.0** | The programme names the smart factory (*Usine 4.0*) among its main target sectors. My final-year team project is on Usine 4.0 (in progress, 2026 to 2027). |
+| **[artifixer-360-pipeline](https://github.com/guilhem0908/artifixer-360-pipeline)** | Pinhole video to 360° equirectangular observations (`Apache-2.0` derivative of NVIDIA ArtiFixer): world-locked 14-view 110° rig, depth/occlusion-aware reprojection sync on a 14B video diffusion model, geometry-locked distillation, and ABCI 4-GPU HPC jobs (PBS/Singularity). Delta: +23,602 lines, 119 tests. Reduced cross-view depth overlap MAE by 27% before distillation (`0.0340 → 0.0247`) and temporal warp MAE from `0.037 → 0.020` on a 117-frame reference run; reference-free quality gates on the 154-frame run motivated a geometry-first redesign. |
+| **[nav_3dgs_pano](https://github.com/guilhem0908/nav_3dgs_pano)** | 3DGS indoor navigation and panoramic rendering in DISCOVERSE / MuJoCo: 5 cm occupancy grid, A* planning, and 4096×2048 feathered cubemap-to-equirectangular stitching logged with poses. |
+| **[KachakaNavigation](https://github.com/guilhem0908/KachakaNavigation)** | ROS 2 Humble robot interface for visual navigation on Kachaka: 4 nodes, stale-frame rejection, velocity clamping, 20 Hz dead-man timer, and typed `kachaka-api` gRPC wrapper (model inference decoupled on `main`). |
 
-## Projects at school
+- **SVLR (Visual-Language Robotics, CNRS-AIST JRL):** Contributed to experimental benchmarks on a real Franka Panda robot arm (memory-based block manipulation and previously-seen object recognition).
+
+## Engineering Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless"><img src="assets/tlse.jpg" width="100%" alt="Top-down view of a cone track with the car, its field-of-view sector and the driven line"></a>
-<b>TLSe Racing, Formula Student driverless</b> (2025 to 2026)<br>
-I built the 2D simulator and tooling: sensor model, track loader, viewer. Teammates wrote the planners.<br>
-<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless">TLSe_Racing_Driverless</a> · <a href="https://github.com/guilhem0908/PathPlanning">PathPlanning</a>
+<a href="https://github.com/5A-SRI-PGE-USINE4-0-2026/bis"><img src="assets/usine-ihm.jpg" width="100%" alt="Salle 315 MFJA collaborative production cell React/TypeScript web HMI"></a>
+<b>PGE Usine 4.0 — Salle 315 MFJA</b> (2026–2027, in progress)<br>
+Digital twin and supervision of a reconfigurable collaborative production cell in <b>ROS 2 Jazzy</b> and <b>Gazebo Harmonic</b>: L1 orchestrator with <b>PlanSys2 / PDDL</b> planning, <b>ISO/TS 15066</b> safety &amp; cascaded emergency stop, Yaskawa HC10/HC10DT (<code>ros2_control</code>), Stäubli TX2-60L, TIAGo mobile robot, Montrac shuttles, ZED 2 RGB-D perception (OpenCV), and React/TypeScript web HMI over WebSocket (<code>:9090</code>).<br>
+<a href="https://github.com/5A-SRI-PGE-USINE4-0-2026/bis">5A-SRI-PGE-USINE4-0-2026/bis</a> · <a href="https://github.com/5A-SRI-PGE-USINE4-0-2026/ihm-orchestrateur">ihm-orchestrateur</a> · <a href="https://guilhem0908.github.io/work/usine-4-0/">Case study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/PFR2"><img src="assets/fil-rouge.jpg" width="100%" alt="A small four-wheel robot next to its live LiDAR scan and the map built from it"></a>
-<b>Projet Fil Rouge</b> (2024 to 2025)<br>
-A real mobile robot built by a team of six. My part: the web Bluetooth HMI, the camera stream and the ball-centring control. Before that, a colour-ball detector in pure C, written with a classmate.<br>
-<a href="https://github.com/guilhem0908/PFR2">PFR2</a> (team repository) · <a href="https://github.com/guilhem0908/PFR">PFR</a>
-</td>
-</tr>
-</table>
-
-
-## Research internship at AIST, Japan (April to August 2026)
-
-**Creation of a 360° navigation dataset using 3D Gaussian Splatting**, Computer Vision Research Team, Artificial Intelligence Research Center. [Read the case study](https://guilhem0908.github.io/work/aist-360-navigation/).
-
-<a href="https://github.com/guilhem0908/artifixer-360-pipeline"><img src="assets/aist-artifixer-360.jpg" width="100%" alt="The same 360° panorama twice: on the left the raw 3D Gaussian render, full of artefacts; on the right the repaired output"></a>
-
-| Repository | What it does |
-| :-- | :-- |
-| **[artifixer-360-pipeline](https://github.com/guilhem0908/artifixer-360-pipeline)** | Plain pinhole video to repaired 360° video: a world-locked rig of 14 views, depth-aware multi-view diffusion consensus and geometry-locked distillation, built on NVIDIA ArtiFixer (+23,602 lines, 119 new tests). Temporal warp error 0.037 to 0.020 on the reference run; the full 154-frame run failed my own acceptance gates, and the repository documents why. |
-| **[nav_3dgs_pano](https://github.com/guilhem0908/nav_3dgs_pano)** | Navigation and panoramic rendering inside a 3DGS scene (DISCOVERSE, MuJoCo): occupancy grid, A*, feathered cubemap-to-equirectangular stitching. |
-| **[KachakaNavigation](https://github.com/guilhem0908/KachakaNavigation)** | ROS 2 Humble robot-side interface for a visual navigation model on the Kachaka robot: stale-frame checks, clamped velocity, dead-man timer. |
-
-## Side projects
-
-Personal studies from October 2026 that extend themes of my internship and team work. They were built with AI assistance, and every number in their READMEs is reproduced by a script in the repository.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/microsplat"><img src="assets/microsplat.jpg" width="100%" alt="Target, render, error and projected ellipses of a small Gaussian-splat scene"></a>
-<b><a href="https://github.com/guilhem0908/microsplat">microsplat</a></b><br>
-3D Gaussian Splatting from scratch: a NumPy reference rasteriser, a differentiable PyTorch twin, and tests that pin every equation. 33.6 dB PSNR on held-out views of a ray-traced scene.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/amr-traffic-lab"><img src="assets/amr-traffic-lab.jpg" width="100%" alt="Two replays of a factory floor: robots gridlocked in a corridor on the left, flowing on the right"></a>
-<b><a href="https://github.com/guilhem0908/amr-traffic-lab">amr-traffic-lab</a></b><br>
-Usine 4.0 intralogistics: how many mobile robots can an aisle take before it jams? The reservation-based traffic manager never gridlocked in 600 simulated one-hour runs.
+<a href="https://github.com/guilhem0908/hackathon-gendarmerie-drones"><img src="assets/hackathon-drones.jpg" width="100%" alt="Division Drone multi-drone mission planning and coordination map"></a>
+<b>Hackathon Gendarmerie nationale — Division Drone</b> (1st place)<br>
+1st place inter-schools ahead of INSA, ENSEEIHT, and ENAC. Decision-support web application for multi-drone mission planning and operational coordination (<b>React 19</b>, <b>TypeScript</b>, <b>Leaflet</b>, IGN, Open-Meteo). Contributed to system design and the deterministic multi-drone planning and coordination engines.<br>
+<a href="https://github.com/guilhem0908/hackathon-gendarmerie-drones">hackathon-gendarmerie-drones</a> · <a href="https://guilhem0908.github.io/work/hackathon-gendarmerie-drones/">Case study</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/erpkit"><img src="assets/erpkit.jpg" width="100%" alt="A pinhole camera footprint drawn on an equirectangular panorama, next to the extracted view"></a>
-<b><a href="https://github.com/guilhem0908/erpkit">erpkit</a></b><br>
-A tested geometry toolkit for 360° images. It measures what stitching costs: six 1024 px faces at 96° sample the sphere 1.41 times more coarsely than a 4096×2048 panorama.
+<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless"><img src="assets/tlse.jpg" width="100%" alt="Formula Student cone track with field-of-view sensor sector and planned trajectory"></a>
+<b>TLSe Racing — Formula Student Driverless</b> (2025–2026)<br>
+Developed <b>Path Planning Studio</b> (3D kinematic web simulator in React, Three.js, Google Cloud Run) and designed a hybrid planner combining <b>RRT</b> and quadratic programming (<b>QP</b>) for curvature/apex optimisation. Built the 2D Pygame simulator, configurable FOV sensor model, typed CSV track loader, closed-loop benchmark, and worked on PyTorch cone detection and ROS/Python/C++ control/vision modules.<br>
+<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless">TLSe_Racing_Driverless</a> · <a href="https://github.com/guilhem0908/PathPlanning">PathPlanning</a> · <a href="https://guilhem0908.github.io/work/tlse-racing-driverless/">Case study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/gaussian-projection-bench"><img src="assets/gaussian-projection-bench.jpg" width="100%" alt="A projected Gaussian on an equirectangular image with two approximating ellipses and error maps"></a>
-<b><a href="https://github.com/guilhem0908/gaussian-projection-bench">gaussian-projection-bench</a></b><br>
-How wrong is the splat? EWA linearisation against the unscented transform through pinhole, fisheye and equirectangular cameras, measured against a Monte-Carlo reference.
+<a href="https://github.com/waliwassim/PFR2"><img src="assets/fil-rouge.jpg" width="100%" alt="Autonomous mobile robot next to live RPLiDAR scan and SLAM map"></a>
+<b>Projet Fil Rouge — Autonomous Mobile Robot</b> (2024–2025)<br>
+Mobile robot built in a team of six (Arduino, Raspberry Pi, RPLiDAR ICP mapping, voice commands, ball tracking): developed the Web Bluetooth single-page HMI, live MJPEG camera stream integration, ball-centring control law, and voice command timing (<code>PFR2</code>), plus a pure C11 colour-ball detector without vision libraries (<code>PFR</code>).<br>
+<a href="https://github.com/waliwassim/PFR2">PFR2</a> · <a href="https://github.com/guilhem0908/PFR">PFR</a> · <a href="https://guilhem0908.github.io/work/projet-fil-rouge/">Case study</a>
 </td>
 </tr>
 </table>
-
-Four more, each with one measured result:
-
-- **[splat-navmap](https://github.com/guilhem0908/splat-navmap)**: on 10 synthetic flats with moderate modelled defects, at an opacity threshold of 0.5, 28.8% of A* paths enter real geometry with centre counting and 1.6% with footprint accumulation (centre counting's own best threshold, 0.3, gives 1.8% but leaves 4.9% of pairs unreachable).
-- **[cone-ekf-slam](https://github.com/guilhem0908/cone-ekf-slam)**: EKF-SLAM on simulated Formula Student cone tracks; nearest-neighbour association picks a wrong cone in 17 of 50 runs at 4 m of sensor range, in 1 of 50 at 15 m.
-- **[usine40-cell-pipeline](https://github.com/guilhem0908/usine40-cell-pipeline)**: a simulated Industry 4.0 production cell (personal study, separate from the class project) through OPC UA, MQTT, PostgreSQL and Grafana; the stored OEE matches the simulator's event log when no sample is lost, and a 60 s broker outage at QoS 0 breaks 45 of 240 windows.
-- **[visual-quality-gate](https://github.com/guilhem0908/visual-quality-gate)**: PaDiM and PatchCore as a quality gate. With a threshold aimed at 5% false rejects on five MVTec AD categories (3 seeds), PatchCore WR50-10% refused 10.5% of good parts and let 6.3% of defective ones through; PaDiM stayed at 4.7% false rejects but let 38.4% through.
