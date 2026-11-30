@@ -104,10 +104,10 @@ Digital twin and supervision of a reconfigurable collaborative production cell i
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless"><img src="assets/tlse.jpg" width="100%" alt="Formula Student cone track with field-of-view sensor sector and planned trajectory"></a>
+<a href="https://path-planning-475644098248.us-west1.run.app/"><img src="assets/tlse-studio.jpg" width="100%" alt="Path Planning Studio 3D web simulator running RRT* + QP trajectory optimisation with live G-G diagram and velocity telemetry"></a>
 <b>TLSe Racing — Formula Student Driverless</b> (2025–2026)<br>
-Developed <b>Path Planning Studio</b> (3D kinematic web simulator in React, Three.js, Google Cloud Run) and designed a hybrid planner combining <b>RRT</b> and quadratic programming (<b>QP</b>) for curvature/apex optimisation. Built the 2D Pygame simulator, configurable FOV sensor model, typed CSV track loader, closed-loop benchmark, and worked on PyTorch cone detection and ROS/Python/C++ control/vision modules.<br>
-<a href="https://github.com/guilhem0908/TLSe_Racing_Driverless">TLSe_Racing_Driverless</a> · <a href="https://github.com/guilhem0908/PathPlanning">PathPlanning</a> · <a href="https://guilhem0908.github.io/work/tlse-racing-driverless/">Case study</a>
+Built <b>Path Planning Studio</b>, a 3D kinematic web simulator in <b>React</b>, <b>TypeScript</b>, <b>Three.js / React Three Fiber</b>, and <b>Recharts</b> deployed on <b>Google Cloud Run</b>, featuring <b>RRT*</b>, <b>QP</b> minimum-curvature optimisation, <b>Laplacian</b> smoothing, a <b>hybrid RRT* + QP</b> pipeline, and live <b>G-G diagram</b> &amp; velocity telemetry. Also built the 2D Pygame simulator, FOV sensor model, typed CSV track loader, closed-loop benchmark, and worked on PyTorch cone detection and ROS/Python/C++ modules.<br>
+<a href="https://github.com/guilhem0908/Path-Planning-Studio">Path-Planning-Studio</a> · <a href="https://path-planning-475644098248.us-west1.run.app/">Live 3D Demo</a> · <a href="https://github.com/guilhem0908/TLSe_Racing_Driverless">TLSe_Racing_Driverless</a> · <a href="https://guilhem0908.github.io/work/tlse-racing-driverless/">Case study</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/waliwassim/PFR2"><img src="assets/fil-rouge.jpg" width="100%" alt="Autonomous mobile robot next to live RPLiDAR scan and SLAM map"></a>
